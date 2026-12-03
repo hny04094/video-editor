@@ -1,0 +1,7 @@
+# 영상/작업 결과물은 저장소에 올리지 않음 (용량)
+*.mp4
+*.mov
+*.wav
+work/
+models/
+__pycache__/
